@@ -1,0 +1,43 @@
+{
+  "best": {
+    "umap_n_neighbors": 10,
+    "hdbscan_min_cluster_size": 60,
+    "hdbscan_min_samples": "None",
+    "n_topics": 3,
+    "outlier_frac": 0.08231707317073167,
+    "micro_topics_lt10": 0,
+    "avg_topic_conf": 0.7241011278528006,
+    "silhouette_umap2d": 0.39376524090766907
+  },
+  "seed": 42,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "vectorizer": {
+    "stop_words": "english",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "max_df": 0.98
+  },
+  "umap_fixed": {
+    "n_components": 5,
+    "min_dist": 0.0,
+    "metric": "cosine",
+    "random_state": 42
+  },
+  "hdbscan_fixed": {
+    "metric": "euclidean",
+    "cluster_selection_method": "eom",
+    "prediction_data": true
+  },
+  "thresholds": {
+    "target_topics": [
+      10,
+      20
+    ],
+    "max_outlier_frac": 0.3,
+    "max_micro_topics_lt10": 3
+  },
+  "timestamp_utc": "2025-12-14T19:02:38.674317"
+}
